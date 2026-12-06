@@ -61,7 +61,7 @@ export default function Live() {
         </div>
       </div>
       <Card>
-        <div className="mb-2 flex items-center justify-between"><h2 className="font-medium">Recognized text</h2>
+        <div className="mb-2 flex items-center justify-between"><div><h2 className="font-medium">Recognized text</h2><p className="text-xs text-slate-400">New gestures are spoken automatically when recognized.</p></div>
           <div className="flex gap-2">
             <button className="btn-ghost" onClick={() => navigator.clipboard?.writeText(joined)} disabled={!joined}><Copy size={14} />Copy</button>
             <button className="btn-ghost" onClick={() => speechSynthesis.speak(new SpeechSynthesisUtterance(spoken))} disabled={!joined}><Volume2 size={14} />Speak</button>
